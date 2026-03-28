@@ -1,0 +1,177 @@
+{
+   "CaesarDiary": {
+      "name": "Caesar Diary",
+      "detailed": true,
+      "puzzle": true,
+      "collectible": false,
+      "description": ""
+   },
+   "LockedLocker": {
+      "name": "Locked Locker",
+      "detailed": true,
+      "puzzle": true,
+      "collectible": false,
+      "description": ""
+   },
+   "CounterweightSheave": {
+      "name": "Counterweight Sheave",
+      "detailed": true,
+      "puzzle": true,
+      "collectible": false,
+      "description": ""
+   },
+   "LaptopPassword": {
+      "name": "Laptop Password",
+      "detailed": true,
+      "puzzle": true,
+      "collectible": false,
+      "description": ""
+   },
+   "PixelShift": {
+      "name": "Pixel Shift",
+      "detailed": true,
+      "puzzle": true,
+      "collectible": false,
+      "description": ""
+   },
+   "FlashDrive": {
+      "name": "Flash Drive",
+      "detailed": false,
+      "puzzle": false,
+      "collectible": true,
+      "description": "A flash drive. It may have contents on it."
+   },
+   "Port": {
+      "name": "Port",
+      "detailed": false,
+      "puzzle": false,
+      "collectible": false,
+      "description": ""
+   },
+   "Printer": {
+      "name": "Printer",
+      "detailed": false,
+      "puzzle": false,
+      "collectible": false,
+      "description": ""
+   },
+   "Key": {
+      "name": "Key",
+      "detailed": false,
+      "puzzle": false,
+      "collectible": true,
+      "description": ""
+   },
+   "Cabinets": {
+      "name": "Cabinets",
+      "detailed": false,
+      "puzzle": false,
+      "collectible": false,
+      "description": ""
+   },
+   "Lamp": {
+      "name": "Lamp",
+      "detailed": false,
+      "puzzle": false,
+      "collectible": false,
+      "description": ""
+   },
+   "Papers": {
+      "name": "Papers",
+      "detailed": false,
+      "puzzle": false,
+      "collectible": false,
+      "description": ""
+   },
+   "Lockers": {
+      "name": "Lockers",
+      "detailed": false,
+      "puzzle": false,
+      "collectible": false,
+      "description": ""
+   },
+   "Antenna": {
+      "name": "Antenna",
+      "detailed": false,
+      "puzzle": false,
+      "collectible": true,
+      "description": ""
+   },
+   "Screwdriver": {
+      "name": "Screwdriver",
+      "detailed": false,
+      "puzzle": false,
+      "collectible": false,
+      "description": ""
+   },
+   "OperationTable": {
+      "name": "Operation Table",
+      "detailed": false,
+      "puzzle": false,
+      "collectible": false,
+      "description": ""
+   },
+   "Posters": {
+      "name": "Posters",
+      "detailed": false,
+      "puzzle": false,
+      "collectible": false,
+      "description": ""
+   },
+   "DismantledRobots": {
+      "name": "Dismantled Robots",
+      "detailed": false,
+      "puzzle": false,
+      "collectible": false,
+      "description": ""
+   },
+   "OldRadio": {
+      "name": "Old Radio",
+      "detailed": false,
+      "puzzle": false,
+      "collectible": false,
+      "description": ""
+   },
+   "Arms": {
+      "name": "Arms",
+      "detailed": true,
+      "puzzle": false,
+      "collectible": false,
+      "description": ""
+   },
+   "Scale": {
+      "name": "Scale",
+      "detailed": true,
+      "puzzle": false,
+      "collectible": false,
+      "description": ""
+   },
+   "Wires": {
+      "name": "Wires",
+      "detailed": false,
+      "puzzle": false,
+      "collectible": false,
+      "description": ""
+   },
+   "Gears": {
+      "name": "Gears",
+      "detailed": true,
+      "puzzle": false,
+      "collectible": false,
+      "description": ""
+   },
+   "Gate": {
+      "name": "Gate",
+      "detailed": false,
+      "puzzle": false,
+      "collectible": false,
+      "description": ""
+   },
+   "Mirror": {
+      "name": "Mirror",
+      "detailed": true,
+      "puzzle": false,
+      "collectible": false,
+      "description": ""
+   }
+}
